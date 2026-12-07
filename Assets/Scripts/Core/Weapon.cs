@@ -4,6 +4,11 @@ using UnityEngine;
 
 public class Weapon : MonoBehaviour
 {
+
+    [SerializeField] private string title;
+    [SerializeField] private int baseDamage;
+
+    
     // Start is called before the first frame update
     void Start()
     {
